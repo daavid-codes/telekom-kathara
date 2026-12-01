@@ -1,6 +1,6 @@
 # Kathará ZH – megoldási útmutató és parancs-puska
 
-Feladat: [[Kathará gyakorló ZH _ ELTE Moodle]] · Online változat: [Claude doc](https://claude.ai/artifact/PRdmrawMdgEMNJipFJjALU)
+Feladat: [[Kathará gyakorló ZH _ ELTE Moodle]]
 
 ## Hogyan használd ezt a jegyzetet
 
